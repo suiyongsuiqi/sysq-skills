@@ -1,0 +1,4 @@
+interface:
+  display_name: "SYSQ Mail Assistant"
+  short_description: "SYSQ temporary email tasks"
+  default_prompt: "Use $sysq-mail-assistant to handle SYSQ temporary email setup, inbox review, and verification-code extraction."
